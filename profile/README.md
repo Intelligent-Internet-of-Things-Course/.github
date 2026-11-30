@@ -112,6 +112,16 @@ The course is delivered in Italian, in-person, with no mandatory attendance. Les
   - *📖 Lecture*
     - 📝 [Markdown](https://github.com/Marco-Picone-Teaching/mp-lectures/blob/main/Lectures/cloud-edge-computing/edge-computing-for-the-iot/edge_computing_for_the_iot.md)
 
+**11. 📚 Edge Computing for the IoT**
+  - *📖 Lecture*
+    - 📝 [Markdown](https://github.com/Marco-Picone-Teaching/mp-lectures/blob/main/Lectures/cloud-edge-computing/edge-computing-for-the-iot/edge_computing_for_the_iot.md)
+
+**12. 📚 IoT Software Design - From an Idea to Working Software**
+  - *📖 Lecture*
+    - 📝 [Markdown](https://github.com/Marco-Picone-Teaching/iot-software-project-design)
+  - *🛠️ Source Code - Playground & Laboratory*
+    - [IoT Software Design - Playground](https://github.com/Marco-Picone-Teaching/iot-software-project-design-playground)
+
 ## 📚 Additional Resources
 
 - [Git Introduction](https://github.com/Intelligent-Internet-of-Things-Course/.github/blob/main/GitInfo.md)
