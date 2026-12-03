@@ -114,7 +114,7 @@ The course is delivered in Italian, in-person, with no mandatory attendance. Les
 
 **11.📚 End-2-End Architecture Design**
   - *📖 Lecture*
-    - 📝 [Markdown](https://github.com/Marco-Picone-Teaching/mp-lectures/blob/main/Lectures/end-to-end-system-design/end2end-architecture-design/end2end_architecture_design.md)
+    - 📝 [Markdown](https://github.com/Marco-Picone-Teaching/mp-lectures/blob/main/Lectures/end-to-end-system-design/end2end-architecture-design/end2end_architecture_design_advanced.md)
 
 **12. 📚 IoT Software Design - From an Idea to Working Software**
   - *📖 Lecture*
