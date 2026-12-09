@@ -121,6 +121,7 @@ The course is delivered in Italian, in-person, with no mandatory attendance. Les
     - 📝 [Markdown](https://github.com/Marco-Picone-Teaching/iot-software-project-design)
   - *🛠️ Source Code - Playground & Laboratory*
     - [IoT Software Design - Playground](https://github.com/Marco-Picone-Teaching/iot-software-project-design-playground)
+    - [IoT Software Design - Laboratory](https://github.com/Marco-Picone-Teaching/iot-software-project-design-laboratory)
 
 ## 📚 Additional Resources
 
