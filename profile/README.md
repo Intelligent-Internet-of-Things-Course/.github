@@ -46,13 +46,10 @@ The course is delivered in Italian, in-person, with no mandatory attendance. Les
 **(D) IoT Architecture & Design**
   - IoT & Edge Computing
   - IoT End-to-End Design
-  - Monolithic and Microservice Architectures for the IoT
-  - IoT Hardware & Software
-  - IoT Security & Privacy
 
 **(E) Advanced Applications & IoT Intelligence**
   - Virtual Objects & Digital Twins
-  - IoT Data Processing, Visualization & Machine Learning
+  - IoT Software Design
 
 ## 📚 Lectures & Source Code Repositories
 
