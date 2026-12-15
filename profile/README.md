@@ -29,7 +29,7 @@ The course is delivered in Italian, in-person, with no mandatory attendance. Les
 
 **(0) Software Development Fundamentals & Best Practices**
   - Python Recap & Best Practices
-  - Object-Oriented Programming (OOP)
+  - Object-Oriented Programming (OOP) – Lecture, Hands-On & Laboratory
   - Development Tools: Git, Virtual Environments, uv & Project Dependency Management
 
 **(A) IoT Introduction & IoT Networking**
