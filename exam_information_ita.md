@@ -1,6 +1,6 @@
 # 🎓 Informazioni sull'Esame - Intelligent Internet of Things (ITA)
 
-**A.A. 2025/2026** - Prof. Marco Picone
+**Prof. Marco Picone**
 
 Questo documento descrive la **struttura dell'esame** e le modalità di calcolo del voto finale.
 Tutti i dettagli sul progetto (proposta, template, esempi, valutazione) sono descritti in [Informazioni sul Progetto](project_information_ita.md).
