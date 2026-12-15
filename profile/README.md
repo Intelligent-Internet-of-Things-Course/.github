@@ -27,6 +27,11 @@ The course is delivered in Italian, in-person, with no mandatory attendance. Les
 
 ## 🎓 Main Topics
 
+**(0) Software Development Fundamentals & Best Practices**
+  - Python Recap & Best Practices
+  - Object-Oriented Programming (OOP)
+  - Development Tools: Git, Virtual Environments, uv & Project Dependency Management
+
 **(A) IoT Introduction & IoT Networking**
   - IoT Physical / Link Layer
   - IoT Network and Transport Layer
