@@ -22,6 +22,22 @@ L'esame è composto da **due prove indipendenti**:
 
 > 📅 **I progetti si presentano solo nelle date ufficiali degli appelli** e/o secondo un **calendario condiviso**, non su appuntamento individuale.
 
+### ✍️ Esame Scritto: Argomenti
+
+L'esame scritto riguarda gli **aspetti teorici e progettuali** degli argomenti presentati a lezione. **Non è richiesta la scrittura di codice.**
+
+**Argomenti esclusi:**
+
+- Lezione 2 - [Python Best Practices, Object Oriented Programming and Use Case Modeling](https://github.com/Marco-Picone-Teaching/mp-lectures/blob/main/Lectures/programming-and-software-engineering/python-best-practices-and-oop/python_oop.md): la lezione non è oggetto dell'esame scritto (non saranno fatte domande sulla parte di coding).
+- Lezione 3 - [IoT Protocols Overview](https://github.com/Marco-Picone-Teaching/mp-lectures/blob/main/Lectures/communication-protocols-and-patterns/iot-protocols-overview/iot_protocols_overview.md): non saranno fatte domande specifiche sulla parte relativa a **TCP e UDP**.
+
+**Indicazioni su lezioni specifiche:**
+
+- **Domanda di design:** l'impostazione della domanda fa riferimento a quanto visto nella Lezione 11 - [End-2-End Architecture Design](https://github.com/Marco-Picone-Teaching/mp-lectures/blob/main/Lectures/end-to-end-system-design/end2end-architecture-design/end2end_architecture_design_advanced.md).
+- Lezione 12 - [IoT Software Design - From an Idea to Working Software](https://github.com/Marco-Picone-Teaching/iot-software-project-design): potranno essere fatte domande sulla **struttura**, sulla **tipologia di requisiti e documenti** e sulle loro **finalità**, ma **non** verrà chiesto di sviluppare questi documenti.
+
+> 💡 Gli argomenti relativi a **Python**, **programmazione a oggetti** e **Software Design** sono invece oggetto del **progetto**, come specificato nelle [Informazioni sul Progetto](project_information_ita.md#-requisiti-del-progetto).
+
 ---
 
 ## 🧮 Calcolo del Voto Finale
