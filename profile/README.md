@@ -123,6 +123,11 @@ The course is delivered in Italian, in-person, with no mandatory attendance. Les
     - [IoT Software Design - Playground](https://github.com/Marco-Picone-Teaching/iot-software-project-design-playground)
     - [IoT Software Design - Laboratory](https://github.com/Marco-Picone-Teaching/iot-software-project-design-laboratory)
 
+## 📝 Exam (Written & Project) Information
+
+- 🎓 [Exam Information (ITA)](https://github.com/Intelligent-Internet-of-Things-Course/.github/blob/main/exam_information_ita.md) - Exam structure, final grade computation, FAQ
+- 💻 [Project Information (ITA)](https://github.com/Intelligent-Internet-of-Things-Course/.github/blob/main/project_information_ita.md) - Project proposal, requirements, templates, examples and evaluation criteria
+
 ## 📚 Additional Resources
 
 - [Git Introduction](https://github.com/Intelligent-Internet-of-Things-Course/.github/blob/main/GitInfo.md)
