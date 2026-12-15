@@ -123,6 +123,14 @@ The course is delivered in Italian, in-person, with no mandatory attendance. Les
     - [IoT Software Design - Playground](https://github.com/Marco-Picone-Teaching/iot-software-project-design-playground)
     - [IoT Software Design - Laboratory](https://github.com/Marco-Picone-Teaching/iot-software-project-design-laboratory)
 
+**13. 📚 Interoperable IoT Architectures: the Web of Things (WoT)**
+  - *📖 Lecture*
+    - 📝 [Markdown](https://github.com/Marco-Picone-Teaching/mp-lectures/blob/main/Lectures/communication-protocols-and-patterns/web-of-things/web_of_things.md)
+
+**14. 📚 IoT & Digital Twin: Introduction & Modeling**
+  - *📖 Lecture*
+    - 📝 [Markdown](https://github.com/Marco-Picone-Teaching/mp-lectures/blob/main/Lectures/digital-twin/digital-twin-introduction-and-modeling/digital_twin_introduction_and_modeling.md)
+
 ## 📝 Exam (Written & Project) Information
 
 - 🎓 [Exam Information (ITA)](https://github.com/Intelligent-Internet-of-Things-Course/.github/blob/main/exam_information_ita.md) - Exam structure, final grade computation, FAQ
